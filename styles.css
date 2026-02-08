@@ -1,0 +1,141 @@
+:root {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #1f2937;
+  background-color: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  width: min(960px, 90%);
+  margin: 0 auto;
+}
+
+.site-header {
+  background: #2f6fed;
+  color: #fff;
+  padding: 32px 0;
+}
+
+.site-header h1 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  opacity: 0.9;
+}
+
+.admin-link {
+  display: inline-block;
+  background: #fff;
+  color: #2f6fed;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+main {
+  padding: 32px 0 48px;
+}
+
+.panel {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  margin-bottom: 24px;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.form label {
+  display: grid;
+  font-weight: 600;
+  gap: 8px;
+}
+
+.form input {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+.form button {
+  width: fit-content;
+  border: none;
+  padding: 10px 20px;
+  background: #2f6fed;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.exam-list {
+  display: grid;
+  gap: 12px;
+}
+
+.exam-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.exam-item h3 {
+  margin: 0 0 4px;
+}
+
+.exam-item a {
+  color: #2f6fed;
+  font-weight: 600;
+}
+
+.exam-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.exam-actions button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.exam-actions .edit {
+  background: #facc15;
+}
+
+.exam-actions .delete {
+  background: #ef4444;
+  color: #fff;
+}
+
+.empty {
+  color: #6b7280;
+}
+
+.site-footer {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 16px 0;
+  text-align: center;
+}
