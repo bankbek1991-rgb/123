@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel | Imtihonlar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Admin panel</h1>
+        <p class="subtitle">Imtihonlarni qo'shish, tahrirlash va o'chirish</p>
+        <a class="admin-link" href="index.html">Bosh sahifaga qaytish</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Yangi imtihon qo'shish</h2>
+        <form id="examForm" class="form">
+          <label>
+            Imtihon nomi
+            <input type="text" name="title" placeholder="Masalan: Pedagogika" required />
+          </label>
+          <label>
+            Imtihon havolasi
+            <input
+              type="url"
+              name="link"
+              placeholder="https://example.com/imtihon"
+              required
+            />
+          </label>
+          <button type="submit">Saqlash</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Imtihonlar ro'yxati</h2>
+        <div class="exam-list" id="adminList">
+          <p class="empty">Hozircha imtihonlar mavjud emas.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2024 Guliston davlat pedagogika instituti</div>
+    </footer>
+
+    <script src="admin.js"></script>
+  </body>
+</html>
